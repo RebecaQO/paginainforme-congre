@@ -4,4 +4,4 @@ Página web interactiva para visualizar el Informe de Gestión 2026 de la Escuel
 
 ## Uso
 
-Abre `index.html` en un navegador. Bootstrap y Chart.js se cargan desde CDN, por lo que los gráficos y estilos completos requieren conexión a internet.
+Abre `index.html` en un navegador. Bootstrap y Chart.js se cargan desde CDN, por lo que los gráficos y estilos completos requieren conexión a internet. Las imágenes institucionales están en la carpeta `assets`.
